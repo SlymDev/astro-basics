@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Alice Smith",
+        "email": "alice@example.com",
+        "age": 30,
+        "occupation": "Software Developer",
+        "is_active": true,
+        "roles": ["admin", "editor"],
+        "profile": {
+            "bio": "Software developer with 10 years of experience.",
+            "website": "https://alice.dev"
+        }
+    },
+    {
+        "name": "Bob Johnson",
+        "email": "bob@example.com",
+        "age": 35,
+        "occupation": "Product Manager",
+        "is_active": true,
+        "roles": ["user"],
+        "profile": {
+            "bio": "Product manager with 5 years of experience.",
+            "website": "https://bob.dev"
+        }
+    }
+]

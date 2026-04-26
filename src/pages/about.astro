@@ -1,0 +1,20 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
+// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+
+<Layout title="About Page">
+	<h1>About Page</h1>
+	<p>Welcome to the about page!</p>
+</Layout>
+<script>
+	// You can also add client-side JavaScript here, and it will only be loaded on this page.
+	const aboutHeading = document.querySelector('h1') as HTMLHeadingElement;
+	if (aboutHeading) {
+		aboutHeading.addEventListener('click', () => {
+			alert('You clicked the about page heading!');
+		});
+	}
+</script>
